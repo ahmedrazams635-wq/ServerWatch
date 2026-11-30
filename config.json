@@ -1,0 +1,16 @@
+{
+  "cpu": {
+    "warning": 70.0,
+    "critical": 90.0
+  },
+  "memory": {
+    "warning": 75.0,
+    "critical": 90.0
+  },
+  "disk": {
+    "warning": 80.0,
+    "critical": 95.0
+  },
+  "disk_mountpoints": ["/"],
+  "check_interval_seconds": 60
+}
